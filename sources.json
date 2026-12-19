@@ -1,13 +1,13 @@
 {
-  "version": "0.23.5",
+  "version": "0.23.6",
   "x86_64-linux": {
     "url": {
-      "cli": "https://releases.gitbutler.com/releases/release/0.23.5-3373/linux/x86_64/GitButler_0.23.5_amd64.AppImage.tar.gz",
-      "gui": "https://releases.gitbutler.com/releases/release/0.23.5-3373/linux/x86_64/GitButler_0.23.5_amd64.deb"
+      "cli": "https://releases.gitbutler.com/releases/release/0.23.6-3406/linux/x86_64/GitButler_0.23.6_amd64.AppImage.tar.gz",
+      "gui": "https://releases.gitbutler.com/releases/release/0.23.6-3406/linux/x86_64/GitButler_0.23.6_amd64.deb"
     },
     "hash": {
-      "cli": "sha256-LFQXQgThBOfGdcRhIugOpxBrlWgeB6jjyiut9ZWFUc0=",
-      "gui": "sha256-iT9RSf0bJvVPPggFjY5dEcAMoMn2MbcLk9rvFdhEEAw="
+      "cli": "sha256-jAAmxLC2wALnTyIPKsgfbsltCqcyWI9VTTLpjRaVgjk=",
+      "gui": "sha256-VyJ7IXfjVJU50swenWFs1buBusJOkCdIpTM/Pxhs4Yg="
     }
   }
 }
